@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom gradient background for main page */
+.bg-gradient-custom {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
